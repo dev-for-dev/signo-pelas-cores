@@ -74,7 +74,7 @@ signo-pelas-cores/
 ├── style.css
 ├── script.js
 └── README.md
-
+```
 ## 📚 Objetivos educativos
 
 - Demonstrar uma aplicação prática de representação binária.
