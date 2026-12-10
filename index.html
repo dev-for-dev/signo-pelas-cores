@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Descubra seu signo solar selecionando cartões coloridos."
+  >
+  <title>Signo pelas cores</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+    <header class="cabecalho">
+      <p class="sobretitulo">Projeto de extensão</p>
+      <h1>Signo pelas cores</h1>
+      <p>Pense na data do seu aniversário e selecione os cartões correspondentes.</p>
+    </header>
+
+    <section id="etapa-dia" class="painel" aria-labelledby="titulo-dia">
+      <h2 id="titulo-dia">Em quais cartões está o dia?</h2>
+      <p class="instrucao">Marque cada cartão que contém o dia do seu aniversário.</p>
+
+      <div id="cartoes-dia" class="grade-cartoes"></div>
+
+      <p id="erro-dia" class="mensagem-erro" role="alert"></p>
+
+      <button id="avancar-mes" class="botao botao-principal" type="button">
+        Continuar
+      </button>
+    </section>
+
+    <section
+      id="etapa-mes"
+      class="painel"
+      aria-labelledby="titulo-mes"
+      hidden
+    >
+      <h2 id="titulo-mes">Em quais cartões está o mês?</h2>
+      <p class="instrucao">Marque cada cartão que contém o mês do seu aniversário.</p>
+
+      <div id="cartoes-mes" class="grade-cartoes"></div>
+
+      <p id="erro-mes" class="mensagem-erro" role="alert"></p>
+
+      <div class="acoes">
+        <button id="voltar-dia" class="botao botao-secundario" type="button">
+          Voltar
+        </button>
+        <button id="revelar-signo" class="botao botao-principal" type="button">
+          Revelar signo
+        </button>
+      </div>
+    </section>
+
+    <section
+      id="resultado"
+      class="painel painel-resultado"
+      aria-live="polite"
+      hidden
+    >
+      <p class="sobretitulo">Seu resultado</p>
+      <h2 id="nome-signo"></h2>
+      <p id="data-aniversario" class="data-resultado"></p>
+
+      <article id="card-descricao" class="card-descricao">
+        <p class="rotulo-card">Uma reflexão para você</p>
+        <p id="texto-descricao"></p>
+      </article>
+
+      <p class="aviso">
+        A descrição é uma reflexão geral inspirada no efeito Forer, não uma
+        avaliação psicológica nem uma característica determinada pelo signo.
+      </p>
+
+      <button id="reiniciar" class="botao botao-secundario" type="button">
+        Começar de novo
+      </button>
+    </section>
+
+    <details class="sobre">
+      <summary>Sobre o projeto e a lógica das tabelas</summary>
+
+      <div class="sobre-conteudo">
+        <h2>Como as tabelas funcionam?</h2>
+        <p>
+          Cada cor representa um valor interno. Os cartões mostram conjuntos
+          diferentes de dias ou meses. Ao selecionar os cartões que contêm a
+          data pensada, o programa soma os valores associados às cores e
+          recupera o dia e o mês. Em seguida, compara essa data com os
+          intervalos convencionais dos signos solares.
+        </p>
+
+        <h2>O que é o efeito Forer?</h2>
+        <p>
+          O efeito Forer descreve a tendência de as pessoas considerarem
+          descrições gerais de personalidade como muito pessoais. O psicólogo
+          Bertram R. Forer apresentou um experimento em sala de aula: seus
+          estudantes receberam descrições generalizadas, iguais entre si, e
+          avaliaram o quanto pareciam corresponder à própria personalidade.
+          O artigo sobre essa demonstração foi publicado em 1949.
+        </p>
+        <p>
+          Neste projeto, uma descrição ampla é sorteada depois da revelação do
+          signo para demonstrar o efeito. Ela não é calculada a partir do signo.
+        </p>
+
+        <p class="referencia">
+          Referência:
+          <a
+            href="https://psycnet.apa.org/record/1949-03749-001?draft=live#1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Forer, B. R. (1949), “The fallacy of personal validation”
+          </a>.
+        </p>
+      </div>
+    </details>
+
+    <footer class="rodape">
+      Projeto educativo. Os intervalos dos signos são convencionais; datas de
+      transição podem variar conforme ano, horário e local de nascimento.
+    </footer>
+  </main>
+</body>
+</html>
