@@ -74,3 +74,15 @@ signo-pelas-cores/
 ├── style.css
 ├── script.js
 └── README.md
+
+## 📚 Objetivos educativos
+
+- Demonstrar uma aplicação prática de representação binária.
+- Exercitar a organização de HTML, CSS e JavaScript em arquivos separados.
+- Criar uma interface interativa acessível e responsiva.
+- Apresentar o efeito Forer de forma crítica e educativa.
+- Incentivar o uso de fontes bibliográficas ao explicar conceitos psicológicos.
+
+## 👤 Autoria
+
+Desenvolvido por André Santos como projeto de extensão universitária.
